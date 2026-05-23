@@ -136,3 +136,6 @@ Partial Public Class Form1
 
     Private Sub Form1_Load(sender As Object, e As EventArgs)
         AddHandler startButton.Click, AddressOf startButton_Click
+End Sub
+
+End Class
